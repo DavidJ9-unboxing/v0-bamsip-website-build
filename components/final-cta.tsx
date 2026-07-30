@@ -21,11 +21,11 @@ export function FinalCta() {
           transition={{ duration: 0.6 }}
           className="mx-auto mb-12 max-w-2xl text-center"
         >
-          <h2 className="font-display text-4xl font-bold lowercase text-balance text-cream sm:text-5xl">
-            don&apos;t miss the manchester rollout.
+          <h2 className="font-display text-4xl font-bold text-balance text-cream sm:text-5xl">
+            Don&apos;t miss the Manchester rollout.
           </h2>
           <p className="mt-4 text-cream2">
-            get on the list, or put your venue in front of the city.
+            Get on the list, or put your venue in front of the city.
           </p>
         </motion.div>
 
@@ -38,10 +38,10 @@ export function FinalCta() {
             className="rounded-3xl border border-flame/25 bg-ink2 p-6 sm:p-8"
           >
             <p className="mb-1 text-xs font-medium uppercase tracking-wider text-flame">
-              going out?
+              Going out?
             </p>
-            <h3 className="mb-6 font-display text-xl font-bold lowercase text-cream">
-              get early access
+            <h3 className="mb-6 font-display text-xl font-bold text-cream">
+              Get early access
             </h3>
             <SignupForm variant="bammer" />
           </motion.div>
@@ -54,10 +54,10 @@ export function FinalCta() {
             className="rounded-3xl border border-amber/25 bg-ink2 p-6 sm:p-8"
           >
             <p className="mb-1 text-xs font-medium uppercase tracking-wider text-amber">
-              run a venue?
+              Run a venue?
             </p>
-            <h3 className="mb-6 font-display text-xl font-bold lowercase text-cream">
-              register interest
+            <h3 className="mb-6 font-display text-xl font-bold text-cream">
+              Register interest
             </h3>
             <SignupForm variant="venue" />
           </motion.div>

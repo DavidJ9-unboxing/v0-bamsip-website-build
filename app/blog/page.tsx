@@ -13,14 +13,14 @@ import {
 } from "@/lib/blog"
 
 export const metadata: Metadata = {
-  title: "What's On in Manchester — The BamSip Blog",
+  title: "What's On in Manchester - The BamSip Blog",
   description:
     "Manchester nightlife news, new openings and the stories shaping the city after dark. Delivered by email, SMS, TikTok and Instagram.",
   alternates: {
     canonical: "/blog",
   },
   openGraph: {
-    title: "What's On in Manchester — The BamSip Blog",
+    title: "What's On in Manchester - The BamSip Blog",
     description:
       "Manchester nightlife news, new openings and the stories shaping the city after dark.",
     url: "/blog",
@@ -67,7 +67,7 @@ export default async function BlogPage({
           </h1>
           <p className="mt-4 text-pretty text-base leading-relaxed text-cream2">
             Nightlife news, new openings and the stories shaping the city after
-            dark. We send the best of it straight to you — by email, SMS, TikTok
+            dark. We send the best of it straight to you - by email, SMS, TikTok
             and Instagram.
           </p>
         </header>
@@ -178,7 +178,7 @@ export default async function BlogPage({
           </div>
         ) : (
           <p className="mt-16 text-center text-mute">
-            No articles here yet — check back soon.
+            No articles here yet - check back soon.
           </p>
         )}
 

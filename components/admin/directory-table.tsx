@@ -125,7 +125,7 @@ export function DirectoryTable({
             Venue directory
           </h1>
           <p className="max-w-2xl text-sm text-mute">
-            Our researched outreach list — {stats.total} venues. No emails or
+            Our researched outreach list - {stats.total} venues. No emails or
             SMS are sent to these contacts until they sign up.
           </p>
         </div>
@@ -230,7 +230,7 @@ export function DirectoryTable({
                       </div>
                     )}
                   </td>
-                  <td className="px-4 py-3 text-cream2">{r.category ?? "—"}</td>
+                  <td className="px-4 py-3 text-cream2">{r.category ?? "-"}</td>
                   <td className="px-4 py-3 text-cream2">
                     <div className="flex flex-col gap-0.5 text-xs">
                       {r.phone && (
@@ -243,7 +243,7 @@ export function DirectoryTable({
                           <Smartphone className="h-3 w-3" /> {r.mobile}
                         </span>
                       )}
-                      {!r.phone && !r.mobile && <span className="text-mute">—</span>}
+                      {!r.phone && !r.mobile && <span className="text-mute">-</span>}
                     </div>
                   </td>
                   <td className="px-4 py-3">
@@ -252,7 +252,7 @@ export function DirectoryTable({
                       {r.facebook && <Facebook className="h-4 w-4" />}
                       {r.website && <Globe className="h-4 w-4" />}
                       {!r.instagram && !r.facebook && !r.website && (
-                        <span className="text-xs">—</span>
+                        <span className="text-xs">-</span>
                       )}
                     </div>
                   </td>
@@ -270,7 +270,7 @@ export function DirectoryTable({
                         )}
                       </div>
                     ) : (
-                      <span className="text-xs text-mute">—</span>
+                      <span className="text-xs text-mute">-</span>
                     )}
                   </td>
                   <td className="px-4 py-3">
@@ -436,7 +436,7 @@ function DetailSheet({
                 <Field label="Landline">
                   <div className="flex items-center gap-2 text-cream2">
                     <Phone className="h-4 w-4 text-mute" />
-                    {selected.phone ?? "—"}
+                    {selected.phone ?? "-"}
                   </div>
                 </Field>
                 <EditField

@@ -106,11 +106,11 @@ export function VenuesContent() {
             >
               <span className="inline-flex items-center gap-2 rounded-full border border-hairline bg-ink2/60 px-3 py-1 text-xs text-cream2 backdrop-blur">
                 <span className="h-1.5 w-1.5 rounded-full bg-amber" />
-                for operators
+                For operators
               </span>
               <h1 className="mt-5 font-display text-5xl font-bold leading-[0.95] tracking-tight text-balance text-cream sm:text-6xl lg:text-7xl">
-                <span className="lowercase">fill your </span>
-                <span className="lowercase text-amber">quiet nights.</span>
+                <span>Fill your </span>
+                <span className="text-amber">quiet nights.</span>
               </h1>
               <p className="mx-auto mt-5 max-w-xl text-lg text-cream2">
                 The operator&apos;s tool for live offers, pre-sold drinks, and
@@ -159,7 +159,7 @@ export function VenuesContent() {
             transition={{ duration: 0.6 }}
           >
             <p className="text-xs font-medium uppercase tracking-wider text-amber">
-              quiet → full bar
+              Quiet → full bar
             </p>
             <h2 className="mt-3 font-display text-3xl font-bold text-balance text-cream sm:text-4xl">
               Turn your slowest hours into your best ones.
@@ -202,7 +202,7 @@ export function VenuesContent() {
           style={{ background: "radial-gradient(circle, rgba(255,181,71,0.16), transparent 70%)" }}
         />
         <div className="relative mx-auto flex max-w-md flex-col items-center text-center">
-          <h2 className="mb-8 font-display text-3xl font-bold lowercase text-balance text-cream sm:text-4xl">
+          <h2 className="mb-8 font-display text-3xl font-bold text-balance text-cream sm:text-4xl">
             The Manchester rollout starts now.
           </h2>
           <SignupForm variant="venue" />
@@ -211,7 +211,7 @@ export function VenuesContent() {
 
       <Footer />
 
-      {/* Floating CTA — the only persistent CTA on this page */}
+      {/* Floating CTA - the only persistent CTA on this page */}
       <motion.div
         initial={{ opacity: 0, y: 40 }}
         animate={{ opacity: 1, y: 0 }}
@@ -226,7 +226,7 @@ export function VenuesContent() {
             <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-ink/60 opacity-75" />
             <span className="relative inline-flex h-2 w-2 rounded-full bg-ink" />
           </span>
-          register interest
+          Register interest
         </Link>
       </motion.div>
     </div>

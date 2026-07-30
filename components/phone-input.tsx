@@ -10,7 +10,7 @@ import {
   SelectValue,
 } from "@/components/ui/select"
 
-/** Curated list of dial codes — UK first so it's the default. */
+/** Curated list of dial codes - UK first so it's the default. */
 const COUNTRIES: { code: string; name: string; dial: string }[] = [
   { code: "GB", name: "United Kingdom", dial: "+44" },
   { code: "IE", name: "Ireland", dial: "+353" },

@@ -83,7 +83,7 @@ export async function findDirectoryMatch(input: {
 /**
  * Called when a venue signs up. Merges the submitted contact details into a
  * matching directory row (if any) and marks it 'pending'. Never overwrites
- * existing non-empty research fields — only fills gaps and records the email.
+ * existing non-empty research fields - only fills gaps and records the email.
  */
 export async function linkSignupToDirectory(signupId: number, input: {
   venueName: string

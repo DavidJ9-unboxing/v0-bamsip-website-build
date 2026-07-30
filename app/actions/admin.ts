@@ -459,15 +459,15 @@ export async function sendPayoutNow(payoutId: number) {
     senderItemId: String(p.id),
     email: p.paypalEmail,
     amountGbp: p.amountGbp,
-    note: "BamSip referral reward — thanks for spreading the word!",
+    note: "BamSip referral reward - thanks for spreading the word!",
   })
 
   // If PayPal isn't configured yet, leave the payout as "owed" so it can be
-  // sent later once credentials are added — don't mark it failed.
+  // sent later once credentials are added - don't mark it failed.
   if ("skipped" in result && result.skipped) {
     await db
       .update(payouts)
-      .set({ error: "PayPal not configured — add PayPal API keys to send." })
+      .set({ error: "PayPal not configured - add PayPal API keys to send." })
       .where(eq(payouts.id, payoutId))
     revalidatePath("/admin/payouts")
     return { ok: false as const, skipped: true as const }

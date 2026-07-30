@@ -55,7 +55,7 @@ export default async function AnalyticsPage({
             Site analytics
           </h1>
           <p className="mt-1 text-sm text-mute">
-            First-party visit metrics for bamsip.com — privacy-friendly, no
+            First-party visit metrics for bamsip.com - privacy-friendly, no
             cookies shared with third parties.
           </p>
         </div>
@@ -85,7 +85,7 @@ export default async function AnalyticsPage({
         />
         <StatCard
           label="Top source"
-          value={referrers[0] ? referrers[0].label : "—"}
+          value={referrers[0] ? referrers[0].label : "-"}
           sub={
             referrers[0]
               ? `${referrers[0].count.toLocaleString()} views`

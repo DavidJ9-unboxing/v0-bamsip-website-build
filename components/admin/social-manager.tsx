@@ -213,7 +213,7 @@ function AccountCard({ account }: { account: Account }) {
       {!account.connected && (
         <p className="flex items-start gap-1.5 text-xs text-mute">
           <AlertCircle className="mt-0.5 h-3.5 w-3.5 shrink-0" />
-          OAuth isn&apos;t wired yet — connecting marks the account ready so the
+          OAuth isn&apos;t wired yet - connecting marks the account ready so the
           publishing pipeline can be tested.
         </p>
       )}

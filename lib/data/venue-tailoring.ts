@@ -1,5 +1,5 @@
 // ─────────────────────────────────────────────────────────────────────────────
-// BamSip — per-venue tailoring for the PRIORITY (Tier A) outreach wave.
+// BamSip - per-venue tailoring for the PRIORITY (Tier A) outreach wave.
 //
 // Keyed by venue id. That id is the same number everywhere:
 //   • `Orig #` on the "Prioritised" tab of BamSip_priority_venues.xlsx
@@ -7,15 +7,15 @@
 //   • `id`     in venues-all.ts
 //
 // Each entry personalises ONE venue's launch-invite email. A venue that is NOT in
-// this map falls back to the generic template — no hook line, default hero image —
+// this map falls back to the generic template - no hook line, default hero image -
 // and the renderer collapses the empty {{hook}} line so there's never a gap.
 //
-// Voice: dry, British, a little cheeky, but still outreach to a busy GM — humour
+// Voice: dry, British, a little cheeky, but still outreach to a busy GM - humour
 // carries the charm, the offer carries the pitch. Most hooks wink at the bespoke
 // hero image that sits directly above the greeting (see hero-image-prompts.md).
 //
 // This is the first, curated batch (26 of the ~86 Tier A venues). Same shape scales
-// to the rest — add an entry and it personalises automatically.
+// to the rest - add an entry and it personalises automatically.
 // ─────────────────────────────────────────────────────────────────────────────
 
 export interface VenueTailoring {

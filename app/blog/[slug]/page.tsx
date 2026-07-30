@@ -22,9 +22,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params
   const post = await getPostBySlug(slug)
-  if (!post) return { title: "Article not found — BamSip" }
+  if (!post) return { title: "Article not found - BamSip" }
   return {
-    title: `${post.title} — BamSip`,
+    title: `${post.title} - BamSip`,
     description: post.excerpt ?? undefined,
     alternates: {
       canonical: `/blog/${post.slug}`,

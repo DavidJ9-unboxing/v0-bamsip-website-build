@@ -144,7 +144,7 @@ export function BammersTable({ initial }: { initial: Bammer[] }) {
                     )}
                   </td>
                   <td className="px-4 py-3 text-cream2">
-                    {r.vibe ? VIBE_LABELS[r.vibe] ?? r.vibe : "—"}
+                    {r.vibe ? VIBE_LABELS[r.vibe] ?? r.vibe : "-"}
                   </td>
                   <td className="px-4 py-3">
                     <span className="inline-flex items-center gap-1 text-cream2">
@@ -194,14 +194,14 @@ export function BammersTable({ initial }: { initial: Bammer[] }) {
                 )}
 
                 <dl className="grid grid-cols-2 gap-3 rounded-xl border border-hairline bg-ink p-3">
-                  <Detail label="Go-to night" value={selected.vibe ? VIBE_LABELS[selected.vibe] ?? selected.vibe : "—"} />
-                  <Detail label="Frequency" value={selected.frequency ?? "—"} />
-                  <Detail label="Wants" value={selected.motivation ? MOTIV_LABELS[selected.motivation] ?? selected.motivation : "—"} />
+                  <Detail label="Go-to night" value={selected.vibe ? VIBE_LABELS[selected.vibe] ?? selected.vibe : "-"} />
+                  <Detail label="Frequency" value={selected.frequency ?? "-"} />
+                  <Detail label="Wants" value={selected.motivation ? MOTIV_LABELS[selected.motivation] ?? selected.motivation : "-"} />
                   <Detail label="Source" value={selected.source} />
                   <Detail label="Referral code" value={selected.referralCode} />
-                  <Detail label="Referred by" value={selected.referredBy ?? "—"} />
+                  <Detail label="Referred by" value={selected.referredBy ?? "-"} />
                   <Detail label="Confirmed referrals" value={`${selected.referralCount} / 50`} />
-                  <Detail label="PayPal" value={selected.paypalEmail ?? "—"} />
+                  <Detail label="PayPal" value={selected.paypalEmail ?? "-"} />
                 </dl>
 
                 <div>

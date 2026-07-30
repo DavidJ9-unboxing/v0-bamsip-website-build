@@ -12,7 +12,7 @@ export function bammerConfirmEmail(
     <h1 style="font-size:22px;margin:0 0 12px;">one tap and you're in, ${escapeHtml(name)} 🎉</h1>
     <p style="line-height:1.6;color:#d9ccc0;">Confirm your spot on the BamSip waitlist. First event lands in Manchester this July, with more all summer into Christmas.</p>
     ${BTN(confirmUrl, "Confirm my spot")}
-    <p style="line-height:1.6;color:#d9ccc0;">Want £5? Refer 50 mates who sign up and we'll pay you — for every 50. Your code:</p>
+    <p style="line-height:1.6;color:#d9ccc0;">Want £5? Refer 50 mates who sign up and we'll pay you - for every 50. Your code:</p>
     <p style="font-size:20px;font-weight:bold;letter-spacing:2px;color:#ff6b54;">${referralCode}</p>
     ${SHELL_CLOSE}`
 }
@@ -21,7 +21,7 @@ export function bammerWelcomeEmail(name: string, shareUrl: string, referralCode:
   return `${SHELL_OPEN}
     <h1 style="font-size:22px;margin:0 0 12px;">you're on the list, ${escapeHtml(name)} 🙌</h1>
     <p style="line-height:1.6;color:#d9ccc0;">We'll let you know the moment tickets for the first Manchester night go live in July.</p>
-    <p style="line-height:1.6;color:#d9ccc0;">Share your link — 50 mates who sign up earns you £5 (every 50, repeatable):</p>
+    <p style="line-height:1.6;color:#d9ccc0;">Share your link - 50 mates who sign up earns you £5 (every 50, repeatable):</p>
     <p style="font-size:16px;font-weight:bold;color:#ff6b54;word-break:break-all;">${shareUrl}</p>
     <p style="color:#9a8d80;font-size:13px;">Your code: <strong>${referralCode}</strong></p>
     ${SHELL_CLOSE}`
@@ -113,7 +113,7 @@ export function buildVenueEmailHtml(content: VenueEmailContent) {
   if (content.mode === "html") return content.rawHtml
 
   const hero = content.heroUrl?.trim()
-    ? `<img src="${content.heroUrl.trim()}" alt="BamSip — Manchester nights, sorted" align="center" style="display:block;width:100%;max-width:520px;height:auto;border-radius:12px;margin:0 auto 20px;" />`
+    ? `<img src="${content.heroUrl.trim()}" alt="BamSip - Manchester nights, sorted" align="center" style="display:block;width:100%;max-width:520px;height:auto;border-radius:12px;margin:0 auto 20px;" />`
     : ""
   const headline = content.headline.trim()
     ? `<h1 style="font-size:22px;margin:0 0 12px;">${escapeHtml(content.headline.trim())}</h1>`

@@ -117,7 +117,7 @@ export async function registerBammer(input: {
       recipientType: "bammer",
       recipientId: row.id,
       template: "bammer-confirm",
-      body: `BamSip: confirm your spot and you're in — ${confirmUrl}. Reply STOP to opt out.`,
+      body: `BamSip: confirm your spot and you're in - ${confirmUrl}. Reply STOP to opt out.`,
     })
   }
 
@@ -326,7 +326,7 @@ async function maybeCreatePayout(referrerCode: string) {
       // Counts toward the auto-approved cap.
       runningApproved += PAYOUT_AMOUNT_GBP
     } else {
-      // Over the cap — ask the approver to sign off.
+      // Over the cap - ask the approver to sign off.
       await notifyApproverOfPayout({
         bammerName: referrer.email,
         bammerEmail: referrer.email,
@@ -347,7 +347,7 @@ async function notifyApproverOfPayout(opts: {
   const approveUrl = `${getBaseUrl()}/admin/payouts`
   await sendEmail({
     to: PAYOUT_APPROVER_EMAIL,
-    subject: `Payout approval needed — ${opts.bammerEmail}`,
+    subject: `Payout approval needed - ${opts.bammerEmail}`,
     recipientType: "venue",
     template: "payout-approval",
     html: `

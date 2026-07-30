@@ -83,7 +83,7 @@ export function PayoutsPanel({
         update(id, { status: "paid", paidAt: new Date(), error: null })
       } else if (res && "skipped" in res && res.skipped) {
         update(id, {
-          error: "PayPal not configured — add PayPal API keys to send.",
+          error: "PayPal not configured - add PayPal API keys to send.",
         })
       } else {
         update(id, { status: "failed" })
@@ -151,7 +151,7 @@ export function PayoutsPanel({
         <div className="flex items-center gap-2 rounded-lg border border-emerald-500/30 bg-emerald-500/10 p-3 text-sm">
           <ShieldCheck className="h-4 w-4 shrink-0 text-emerald-600" />
           <p className="text-foreground">
-            <span className="font-medium">PayPal LIVE mode active</span> — sending
+            <span className="font-medium">PayPal LIVE mode active</span> - sending
             a payout transfers real money to the recipient.
           </p>
         </div>
@@ -161,7 +161,7 @@ export function PayoutsPanel({
         <div className="flex items-center gap-2 rounded-lg border border-amber-500/30 bg-amber-500/10 p-3 text-sm">
           <AlertCircle className="h-4 w-4 shrink-0 text-amber-600" />
           <p className="text-foreground">
-            <span className="font-medium">PayPal SANDBOX mode</span> — payouts are
+            <span className="font-medium">PayPal SANDBOX mode</span> - payouts are
             test-only. Set{" "}
             <code className="rounded bg-muted px-1 py-0.5 text-xs">
               PAYPAL_ENV=live
@@ -219,7 +219,7 @@ export function PayoutsPanel({
             {rows.map((r) => (
               <TableRow key={r.id}>
                 <TableCell>
-                  <div className="font-medium">{r.bammerName ?? "—"}</div>
+                  <div className="font-medium">{r.bammerName ?? "-"}</div>
                   <div className="text-xs text-muted-foreground">
                     {r.bammerEmail}
                   </div>

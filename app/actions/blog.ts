@@ -190,7 +190,7 @@ export async function listSocialAccounts() {
 
 /**
  * Placeholder connect flow. The real OAuth handshake for Instagram / TikTok
- * isn't set up yet — this records the handle and flips the account to
+ * isn't set up yet - this records the handle and flips the account to
  * "connected" so the rest of the pipeline can be wired and tested. Swap the
  * body for the real OAuth callback once API credentials exist.
  */
@@ -309,7 +309,7 @@ export async function publishSocialPost(id: number) {
       .update(socialPosts)
       .set({
         status: "blocked",
-        error: `${post.platform} account not connected yet — connect it in Social settings to publish.`,
+        error: `${post.platform} account not connected yet - connect it in Social settings to publish.`,
       })
       .where(eq(socialPosts.id, id))
     revalidatePath("/admin/social")

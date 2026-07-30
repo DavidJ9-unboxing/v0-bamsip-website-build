@@ -134,7 +134,7 @@ export function VenuesTable({ initial }: { initial: Venue[] }) {
                     <div className="text-xs text-mute">{r.email}</div>
                   </td>
                   <td className="px-4 py-3 text-cream2">
-                    {r.venueType ? TYPE_LABELS[r.venueType] ?? r.venueType : "—"}
+                    {r.venueType ? TYPE_LABELS[r.venueType] ?? r.venueType : "-"}
                   </td>
                   <td className="px-4 py-3">
                     <StatusBadge status={r.status} />
@@ -188,7 +188,7 @@ export function VenuesTable({ initial }: { initial: Venue[] }) {
                     value={
                       selected.venueType
                         ? TYPE_LABELS[selected.venueType] ?? selected.venueType
-                        : "—"
+                        : "-"
                     }
                   />
                   <Detail
@@ -196,7 +196,7 @@ export function VenuesTable({ initial }: { initial: Venue[] }) {
                     value={
                       selected.goal
                         ? GOAL_LABELS[selected.goal] ?? selected.goal
-                        : "—"
+                        : "-"
                     }
                   />
                   <Detail label="Source" value={selected.source} />

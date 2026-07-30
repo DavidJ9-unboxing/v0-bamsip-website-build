@@ -102,7 +102,7 @@ export const venueSignups = pgTable("venue_signups", {
 })
 
 /**
- * venue_directory holds venues we've researched (prospects) — this is OUR record,
+ * venue_directory holds venues we've researched (prospects) - this is OUR record,
  * not a sign-up. Lifecycle: prospect -> pending -> signed_up.
  * When a venue submits the sign-up form we try to merge it into the matching
  * directory row and link it via signupId.
@@ -125,13 +125,13 @@ export const venueDirectory = pgTable("venue_directory", {
   source: text("source"),
   confidence: text("confidence"),
   description: text("description"),
-  // Display order — pre-computed in the source data (1 = highest priority).
+  // Display order - pre-computed in the source data (1 = highest priority).
   priority: integer("priority"),
   // Priority tier from the source ranking: "A" | "B" | "C" (null = lower/untiered).
   tier: text("tier"),
   // false = no valid email (or a scraping artifact); sending is disabled.
   emailable: boolean("emailable").notNull().default(true),
-  // Outreach tracking — incremented only on a confirmed successful send.
+  // Outreach tracking - incremented only on a confirmed successful send.
   timesSent: integer("times_sent").notNull().default(0),
   lastSentAt: timestamp("last_sent_at"),
   // landlines from research

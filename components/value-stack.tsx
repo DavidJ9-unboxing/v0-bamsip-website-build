@@ -5,12 +5,12 @@ import { motion } from "framer-motion"
 import { Check, ArrowRight } from "lucide-react"
 
 const stack = [
-  { item: "Bammer-only nights, gigs & themed events", value: "members only" },
-  { item: "Early access + member pricing on tickets", value: "first dibs" },
-  { item: "Pre-buy drinks at up to 40% off", value: "save £££ a night" },
-  { item: "Live flash deals all night long", value: "drop alerts" },
-  { item: "One-tap plans for the whole group", value: "no more chaos" },
-  { item: "First dibs on Manchester launch venues", value: "early access" },
+  { item: "Bammer-only nights, gigs & themed events", value: "Members only" },
+  { item: "Early access + member pricing on tickets", value: "First dibs" },
+  { item: "Pre-buy drinks at up to 40% off", value: "Save £££ a night" },
+  { item: "Live flash deals all night long", value: "Drop alerts" },
+  { item: "One-tap plans for the whole group", value: "No more chaos" },
+  { item: "First dibs on Manchester launch venues", value: "Early access" },
 ]
 
 export function ValueStack() {
@@ -25,10 +25,10 @@ export function ValueStack() {
           className="mx-auto mb-10 max-w-2xl text-center"
         >
           <p className="text-xs font-medium uppercase tracking-wider text-flame">
-            here&apos;s everything you get
+            Here&apos;s everything you get
           </p>
           <h2 className="mt-3 font-display text-3xl font-bold text-balance text-cream sm:text-4xl">
-            all of it. <span className="text-flame">none of the catch.</span>
+            All of it. <span className="text-flame">None of the catch.</span>
           </h2>
         </motion.div>
 
@@ -58,13 +58,13 @@ export function ValueStack() {
 
           <div className="flex flex-col items-center gap-1 border-t border-hairline bg-flame/5 px-6 py-8 text-center">
             <span className="text-sm uppercase tracking-wider text-mute">
-              your price today
+              Your price today
             </span>
-            <span className="font-display text-5xl font-bold lowercase text-flame">
-              free
+            <span className="font-display text-5xl font-bold text-flame">
+              Free
             </span>
             <span className="mt-1 text-sm text-cream2">
-              free to download. free to use. you only pay for the drinks you
+              Free to download. Free to use. You only pay for the drinks you
               choose, at a discount.
             </span>
           </div>

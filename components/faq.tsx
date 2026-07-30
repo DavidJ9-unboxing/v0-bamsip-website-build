@@ -33,8 +33,8 @@ export function FAQ({ items, sectionLabel = "FAQ" }: FAQProps) {
             {sectionLabel}
           </p>
           <h2 className="text-3xl sm:text-4xl font-bold text-cream">
-            questions?{" "}
-            <span className="text-flame">answered.</span>
+            Questions?{" "}
+            <span className="text-flame">Answered.</span>
           </h2>
         </motion.div>
 

@@ -7,18 +7,18 @@ import { Share2, Users, BadgePoundSterling, ArrowRight } from "lucide-react"
 const steps = [
   {
     icon: Share2,
-    title: "share your link",
-    body: "every bammer gets a unique invite link the moment they join.",
+    title: "Share your link",
+    body: "Every Bammer gets a unique invite link the moment they join.",
   },
   {
     icon: Users,
     title: "50 mates sign up",
-    body: "when 50 friends register and confirm through your link, you've hit it.",
+    body: "When 50 friends register and confirm through your link, you've hit it.",
   },
   {
     icon: BadgePoundSterling,
-    title: "we send you £5",
-    body: "paid straight to your PayPal. every 50 mates earns another £5. no cap.",
+    title: "We send you £5",
+    body: "Paid straight to your PayPal. Every 50 mates earns another £5. No cap.",
   },
 ]
 
@@ -35,15 +35,15 @@ export function ReferralOffer() {
         >
           <div className="flex flex-col items-center gap-3 border-b border-hairline bg-flame/5 px-6 py-10 text-center">
             <span className="text-xs font-medium uppercase tracking-wider text-flame">
-              bring your people
+              Bring your people
             </span>
-            <h2 className="font-display text-3xl font-bold lowercase text-balance text-cream sm:text-4xl">
-              get <span className="text-flame">£5 for every 50 mates</span> you
+            <h2 className="font-display text-3xl font-bold text-balance text-cream sm:text-4xl">
+              Get <span className="text-flame">£5 for every 50 mates</span> you
               bring
             </h2>
             <p className="max-w-md text-cream2">
-              spread the word and we&apos;ll pay you for it. refer 50 friends who
-              join, earn a fiver. do it again, earn another. simple.
+              Spread the word and we&apos;ll pay you for it. Refer 50 friends who
+              join, earn a fiver. Do it again, earn another. Simple.
             </p>
           </div>
 
@@ -60,7 +60,7 @@ export function ReferralOffer() {
                 <span className="flex h-11 w-11 items-center justify-center rounded-full bg-flame/10 text-flame">
                   <s.icon className="h-5 w-5" />
                 </span>
-                <h3 className="font-display text-lg font-semibold lowercase text-cream">
+                <h3 className="font-display text-lg font-semibold text-cream">
                   {s.title}
                 </h3>
                 <p className="text-sm leading-relaxed text-cream2">{s.body}</p>
@@ -73,11 +73,11 @@ export function ReferralOffer() {
               href="#waitlist"
               className="inline-flex items-center gap-2 rounded-full bg-flame px-7 py-3.5 text-sm font-semibold text-cream outline-none transition-all hover:bg-flame-soft focus-visible:ring-2 focus-visible:ring-flame focus-visible:ring-offset-2 focus-visible:ring-offset-ink"
             >
-              register & get your link
+              Register & get your link
               <ArrowRight className="h-4 w-4" />
             </Link>
             <p className="text-xs text-mute">
-              your invite link is emailed to you the moment you confirm.
+              Your invite link is emailed to you the moment you confirm.
             </p>
           </div>
         </motion.div>

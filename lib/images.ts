@@ -1,6 +1,6 @@
 // Central manifest for the BamSip nightlife image library.
 // All images live in /public/images and are warm, premium, coral/amber-lit
-// Manchester nightlife scenes — tasteful, not stock-cheesy.
+// Manchester nightlife scenes - tasteful, not stock-cheesy.
 
 export const images = {
   heroNight: {

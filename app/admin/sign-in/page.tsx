@@ -4,7 +4,7 @@ import { auth } from "@/lib/auth"
 import { isAdminEmail } from "@/lib/admin-emails"
 import { AdminAuthForm } from "@/components/admin-auth-form"
 
-export const metadata = { title: "Admin sign in — BamSip" }
+export const metadata = { title: "Admin sign in - BamSip" }
 
 export default async function AdminSignInPage() {
   const session = await auth.api.getSession({ headers: await headers() })

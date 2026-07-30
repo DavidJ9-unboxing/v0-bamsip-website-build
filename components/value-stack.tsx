@@ -5,12 +5,12 @@ import { motion } from "framer-motion"
 import { Check, ArrowRight } from "lucide-react"
 
 const stack = [
-  { item: "Bammer-only nights, gigs & themed events", value: "members only" },
-  { item: "Early access + member pricing on tickets", value: "first dibs" },
-  { item: "Pre-buy drinks at up to 40% off", value: "save £££ a night" },
-  { item: "Live flash deals all night long", value: "drop alerts" },
-  { item: "One-tap plans for the whole group", value: "no more chaos" },
-  { item: "First dibs on Manchester launch venues", value: "early access" },
+  { item: "Bammer-only nights, gigs & themed events", value: "Members only" },
+  { item: "Early access + member pricing on tickets", value: "First dibs" },
+  { item: "Pre-buy drinks at up to 40% off", value: "Save £££ a night" },
+  { item: "Live flash deals all night long", value: "Drop alerts" },
+  { item: "One-tap plans for the whole group", value: "No more chaos" },
+  { item: "First dibs on Manchester launch venues", value: "Early access" },
 ]
 
 export function ValueStack() {
@@ -25,10 +25,10 @@ export function ValueStack() {
           className="mx-auto mb-10 max-w-2xl text-center"
         >
           <p className="text-xs font-medium uppercase tracking-wider text-flame">
-            here&apos;s everything you get
+            Here&apos;s everything you get
           </p>
           <h2 className="mt-3 font-display text-3xl font-bold text-balance text-cream sm:text-4xl">
-            all of it. <span className="text-flame">none of the catch.</span>
+            All of it. <span className="text-flame">None of the catch.</span>
           </h2>
         </motion.div>
 

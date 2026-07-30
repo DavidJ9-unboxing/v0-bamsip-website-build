@@ -24,18 +24,18 @@ export function HomeHero() {
               Manchester rollout, now onboarding
             </span>
             <h1 className="mt-5 font-display text-5xl font-bold leading-[0.95] tracking-tight text-balance text-cream sm:text-6xl lg:text-7xl">
-              <span className="lowercase">smarter </span>
-              <span className="lowercase text-flame">nights out.</span>
+              <span>Smarter </span>
+              <span className="text-flame">nights out.</span>
             </h1>
             <p className="mx-auto mt-5 max-w-md text-lg leading-relaxed text-cream2 lg:mx-0">
-              see where the best deals are right now, plus events and bammer-only
+              See where the best deals are right now, plus events and Bammer-only
               nights worth planning for, with your drinks pre-bought for less
               before you head out.
             </p>
 
             {/* Proof chips */}
             <div className="mt-6 flex flex-wrap items-center justify-center gap-2 lg:justify-start">
-              {["free to download", "live deals near you", "save up to 40%"].map(
+              {["Free to download", "Live deals near you", "Save up to 40%"].map(
                 (chip) => (
                   <span
                     key={chip}
@@ -52,14 +52,14 @@ export function HomeHero() {
                 href="/#waitlist"
                 className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-flame px-6 py-3 text-sm font-semibold text-cream outline-none transition-all hover:bg-flame-soft focus-visible:ring-2 focus-visible:ring-flame focus-visible:ring-offset-2 focus-visible:ring-offset-ink sm:w-auto"
               >
-                get early access
+                Get early access
                 <ArrowRight className="h-4 w-4" />
               </Link>
               <Link
                 href="/bammers"
                 className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-hairline bg-ink2/60 px-6 py-3 text-sm font-semibold text-cream backdrop-blur outline-none transition-colors hover:border-flame/40 focus-visible:ring-2 focus-visible:ring-flame sm:w-auto"
               >
-                see the app
+                See the app
               </Link>
             </div>
 
@@ -68,7 +68,7 @@ export function HomeHero() {
               className="mt-6 inline-flex items-center gap-2 text-sm text-mute transition-colors hover:text-amber"
             >
               <Store className="h-4 w-4 text-amber" />
-              run a venue? fill your quiet nights.
+              Run a venue? Fill your quiet nights.
               <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </motion.div>

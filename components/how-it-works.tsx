@@ -27,8 +27,8 @@ export function HowItWorks({ steps }: HowItWorksProps) {
             How it works
           </p>
           <h2 className="text-3xl sm:text-4xl font-bold text-cream">
-            three steps.{" "}
-            <span className="text-flame">done.</span>
+            Three steps.{" "}
+            <span className="text-flame">Done.</span>
           </h2>
         </motion.div>
 

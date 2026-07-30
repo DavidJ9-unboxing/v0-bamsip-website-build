@@ -7,18 +7,18 @@ import { PhoneDemo } from "./phone-demo"
 const points = [
   {
     icon: Compass,
-    title: "discover what's live",
-    body: "open the map, filter by vibe, see every deal dropping near you right now.",
+    title: "Discover what's live",
+    body: "Open the map, filter by vibe, see every deal dropping near you right now.",
   },
   {
     icon: Wallet,
-    title: "pre-buy before you arrive",
-    body: "lock in cocktails at The Salford Distillery before you leave the house.",
+    title: "Pre-buy before you arrive",
+    body: "Lock in cocktails at The Salford Distillery before you leave the house.",
   },
   {
     icon: Smartphone,
-    title: "tap to redeem",
-    body: "hold your phone to the reader at the bar. sorted. show the bar.",
+    title: "Tap to redeem",
+    body: "Hold your phone to the reader at the bar. Sorted. Show the bar.",
   },
 ]
 
@@ -28,13 +28,13 @@ export function DemoSection() {
       <div className="mx-auto max-w-7xl">
         <div className="mx-auto mb-12 max-w-2xl text-center">
           <p className="text-xs font-medium uppercase tracking-wider text-flame">
-            the app
+            The app
           </p>
           <h2 className="mt-3 font-display text-3xl font-bold text-balance text-cream sm:text-4xl">
-            have a play. it&apos;s the real thing.
+            Have a play. It&apos;s the real thing.
           </h2>
           <p className="mt-3 text-cream2">
-            tap through the journey - home, map, a venue, pre-buy, then redeem at
+            Tap through the journey - home, map, a venue, pre-buy, then redeem at
             the bar.
           </p>
         </div>
@@ -64,7 +64,7 @@ export function DemoSection() {
                   <p.icon className="h-5 w-5" />
                 </div>
                 <div>
-                  <h3 className="font-display text-lg font-semibold lowercase text-cream">
+                  <h3 className="font-display text-lg font-semibold text-cream">
                     {p.title}
                   </h3>
                   <p className="mt-1 text-sm leading-relaxed text-cream2">

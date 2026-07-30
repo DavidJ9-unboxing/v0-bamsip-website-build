@@ -6,28 +6,28 @@ import { MapPin } from "lucide-react"
 const milestones = [
   {
     when: "July",
-    title: "the first night",
+    title: "The first night",
     place: "Manchester",
-    body: "our launch event kicks off in a Manchester venue. bammer-only, drinks pre-bought, the whole thing sorted.",
+    body: "Our launch event kicks off in a Manchester venue. Bammer-only, drinks pre-bought, the whole thing sorted.",
     highlight: true,
   },
   {
     when: "Aug",
-    title: "summer takeover",
-    place: "more nights, more venues",
-    body: "additional events roll out across the summer as we bring more Manchester venues on board.",
+    title: "Summer takeover",
+    place: "More nights, more venues",
+    body: "Additional events roll out across the summer as we bring more Manchester venues on board.",
   },
   {
     when: "Sept",
-    title: "gearing up",
-    place: "the big push",
-    body: "students back, nights drawing in. we ramp up events and open the doors to more bammers.",
+    title: "Gearing up",
+    place: "The big push",
+    body: "Students back, nights drawing in. We ramp up events and open the doors to more Bammers.",
   },
   {
     when: "Dec",
-    title: "the run into Christmas",
-    place: "peak season",
-    body: "the busiest nights of the year, fully loaded with deals, gigs and themed events.",
+    title: "The run into Christmas",
+    place: "Peak season",
+    body: "The busiest nights of the year, fully loaded with deals, gigs and themed events.",
   },
 ]
 
@@ -43,13 +43,13 @@ export function EventTimeline() {
           className="mx-auto mb-12 max-w-2xl text-center"
         >
           <p className="text-xs font-medium uppercase tracking-wider text-flame">
-            what&apos;s coming
+            What&apos;s coming
           </p>
           <h2 className="mt-3 font-display text-3xl font-bold text-balance text-cream sm:text-4xl">
-            it starts in <span className="text-flame">Manchester this July.</span>
+            It starts in <span className="text-flame">Manchester this July.</span>
           </h2>
           <p className="mt-4 text-cream2">
-            one launch night, then a summer of events as we build to September
+            One launch night, then a summer of events as we build to September
             and the run into Christmas.
           </p>
         </motion.div>
@@ -77,7 +77,7 @@ export function EventTimeline() {
               >
                 {m.when}
               </span>
-              <h3 className="mt-4 font-display text-xl font-semibold lowercase text-cream">
+              <h3 className="mt-4 font-display text-xl font-semibold text-cream">
                 {m.title}
               </h3>
               <span className="mt-1 inline-flex items-center gap-1.5 text-sm font-medium text-amber">

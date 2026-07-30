@@ -11,19 +11,19 @@ const testimonials = [
     name: "Maya",
     detail: "Northern Quarter regular",
     quote:
-      "Got us into a bammer-only live set before tickets even went public. The whole crew came. Best night we've had in ages.",
+      "Got us into a Bammer-only live set before tickets even went public. The whole crew came. Best night we've had in ages.",
   },
   {
     initial: "J",
     name: "Jordan",
-    detail: "out most Fridays",
+    detail: "Out most Fridays",
     quote:
       "There's always a themed night on somewhere. We just pick one, pre-buy the drinks and go. No more standing around deciding.",
   },
   {
     initial: "P",
     name: "Priya",
-    detail: "always plans the group",
+    detail: "Always plans the group",
     quote:
       "Shared the whole event to the group chat in one tap. For once everyone actually showed up to the same place.",
   },
@@ -41,10 +41,10 @@ export function Testimonials() {
           className="mx-auto mb-12 max-w-2xl text-center"
         >
           <p className="text-xs font-medium uppercase tracking-wider text-flame">
-            the word on the street
+            The word on the street
           </p>
           <h2 className="mt-3 font-display text-3xl font-bold text-balance text-cream sm:text-4xl">
-            nights that just <span className="text-flame">work.</span>
+            Nights that just <span className="text-flame">work.</span>
           </h2>
         </motion.div>
 

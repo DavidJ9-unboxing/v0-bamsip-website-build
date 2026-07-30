@@ -40,13 +40,13 @@ export function VenuesTeaser() {
       <div className="relative mx-auto max-w-5xl">
         <div className="max-w-2xl">
           <p className="text-xs font-medium uppercase tracking-wider text-amber">
-            for venues
+            For venues
           </p>
-          <h2 className="mt-3 font-display text-4xl font-bold lowercase text-balance text-cream sm:text-5xl">
-            fill your dead nights.
+          <h2 className="mt-3 font-display text-4xl font-bold text-balance text-cream sm:text-5xl">
+            Fill your dead nights.
           </h2>
           <p className="mt-4 text-lg text-cream2">
-            push live offers, pre-sell drinks, and see what actually drove every
+            Push live offers, pre-sell drinks, and see what actually drove every
             redemption.
           </p>
         </div>
@@ -72,7 +72,7 @@ export function VenuesTeaser() {
           href="/venues"
           className="mt-10 inline-flex items-center gap-2 rounded-full bg-amber px-6 py-3 text-sm font-semibold text-ink outline-none transition-all hover:bg-amber-soft focus-visible:ring-2 focus-visible:ring-amber focus-visible:ring-offset-2 focus-visible:ring-offset-ink2"
         >
-          register venue interest
+          Register venue interest
           <ArrowRight className="h-4 w-4" />
         </Link>
       </div>

@@ -148,8 +148,8 @@ export function PhoneDemo({ float = false }: { float?: boolean }) {
                   <p className="mt-2 text-[11px] uppercase tracking-wider text-mute">
                     Tonight in Manchester
                   </p>
-                  <h2 className="font-display text-2xl font-bold lowercase text-cream">
-                    smarter nights out.
+                  <h2 className="font-display text-2xl font-bold text-cream">
+                    Smarter nights out.
                   </h2>
 
                   <button
@@ -705,17 +705,17 @@ export function PhoneDemo({ float = false }: { float?: boolean }) {
                           <Wifi className="h-7 w-7 text-cream" />
                         </div>
                       </div>
-                      <h3 className="mt-6 font-display text-xl font-bold lowercase text-cream">
-                        tap to redeem
+                      <h3 className="mt-6 font-display text-xl font-bold text-cream">
+                        Tap to redeem
                       </h3>
                       <p className="mt-1 text-xs text-cream2">
-                        hold near the BamSip reader at the bar
+                        Hold near the BamSip reader at the bar
                       </p>
                       <button
                         onClick={() => setRedeemed(true)}
                         className="mt-6 rounded-full bg-flame px-6 py-2.5 text-sm font-semibold text-cream"
                       >
-                        simulate tap
+                        Simulate tap
                       </button>
                     </>
                   ) : (
@@ -727,10 +727,10 @@ export function PhoneDemo({ float = false }: { float?: boolean }) {
                       <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-success">
                         <Check className="h-8 w-8 text-ink" />
                       </div>
-                      <h3 className="mt-5 font-display text-2xl font-bold lowercase text-cream">
-                        sorted.
+                      <h3 className="mt-5 font-display text-2xl font-bold text-cream">
+                        Sorted.
                       </h3>
-                      <p className="mt-1 text-sm text-cream2">show the bar.</p>
+                      <p className="mt-1 text-sm text-cream2">Show the bar.</p>
                       <button
                         onClick={() => {
                           setLocked(false)

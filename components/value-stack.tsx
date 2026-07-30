@@ -58,13 +58,13 @@ export function ValueStack() {
 
           <div className="flex flex-col items-center gap-1 border-t border-hairline bg-flame/5 px-6 py-8 text-center">
             <span className="text-sm uppercase tracking-wider text-mute">
-              your price today
+              Your price today
             </span>
-            <span className="font-display text-5xl font-bold lowercase text-flame">
-              free
+            <span className="font-display text-5xl font-bold text-flame">
+              Free
             </span>
             <span className="mt-1 text-sm text-cream2">
-              free to download. free to use. you only pay for the drinks you
+              Free to download. Free to use. You only pay for the drinks you
               choose, at a discount.
             </span>
           </div>

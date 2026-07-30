@@ -6,35 +6,35 @@ import { Zap, Heart, PiggyBank, Check } from "lucide-react"
 const columns = [
   {
     icon: Zap,
-    kicker: "functional",
-    title: "the whole night, handled",
+    kicker: "Functional",
+    title: "The whole night, handled",
     points: [
-      "live map of the best deals near you now",
-      "events & bammer-only nights when you want them",
-      "pre-buy your drinks before you head out",
-      "share the plan to the group in one tap",
+      "Live map of the best deals near you now",
+      "Events & Bammer-only nights when you want them",
+      "Pre-buy your drinks before you head out",
+      "Share the plan to the group in one tap",
     ],
   },
   {
     icon: Heart,
-    kicker: "emotional",
-    title: "the night everyone remembers",
+    kicker: "Emotional",
+    title: "The night everyone remembers",
     points: [
-      "always know where the night's at",
-      "more time with mates, less faffing",
-      "be the friend with the plan, every time",
-      "first to the gigs and themed nights too",
+      "Always know where the night's at",
+      "More time with mates, less faffing",
+      "Be the friend with the plan, every time",
+      "First to the gigs and themed nights too",
     ],
   },
   {
     icon: PiggyBank,
-    kicker: "financial",
-    title: "spend less, do more",
+    kicker: "Financial",
+    title: "Spend less, do more",
     points: [
-      "save up to 40% pre-buying drinks",
-      "member pricing on event tickets",
-      "no booking fees, no catch",
-      "free to download, free to use",
+      "Save up to 40% pre-buying drinks",
+      "Member pricing on event tickets",
+      "No booking fees, no catch",
+      "Free to download, free to use",
     ],
   },
 ]
@@ -51,10 +51,10 @@ export function BenefitsTriad() {
           className="mx-auto mb-12 max-w-2xl text-center"
         >
           <p className="text-xs font-medium uppercase tracking-wider text-flame">
-            this is the fix
+            This is the fix
           </p>
           <h2 className="mt-3 font-display text-3xl font-bold text-balance text-cream sm:text-4xl">
-            one app for the night you actually wanted.
+            One app for the night you actually wanted.
           </h2>
         </motion.div>
 

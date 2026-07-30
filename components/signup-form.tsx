@@ -228,7 +228,7 @@ export function SignupForm({ variant, headline }: SignupFormProps) {
         className="w-full max-w-md"
       >
         {headline && (
-          <h3 className="mb-6 text-center text-xl font-bold lowercase text-cream">
+          <h3 className="mb-6 text-center text-xl font-bold text-cream">
             {headline}
           </h3>
         )}
@@ -239,19 +239,19 @@ export function SignupForm({ variant, headline }: SignupFormProps) {
         )}
         <form onSubmit={bammerForm.handleSubmit(onSubmitBammer)} className="space-y-4">
           <div>
-            <Input {...bammerForm.register("name")} placeholder="first name" className={fieldClass} />
+            <Input {...bammerForm.register("name")} placeholder="First name" className={fieldClass} />
             {e.name && <p className="mt-1 text-xs text-error">{e.name.message}</p>}
           </div>
 
           <div>
-            <Input {...bammerForm.register("email")} type="email" placeholder="email" className={fieldClass} />
+            <Input {...bammerForm.register("email")} type="email" placeholder="Email" className={fieldClass} />
             {e.email && <p className="mt-1 text-xs text-error">{e.email.message}</p>}
           </div>
 
           <div>
             <PhoneInput
               accent="flame"
-              placeholder="mobile (optional)"
+              placeholder="Mobile (optional)"
               onChange={(v) => bammerForm.setValue("phone", v)}
             />
           </div>
@@ -263,48 +263,48 @@ export function SignupForm({ variant, headline }: SignupFormProps) {
               className="mt-0.5 border-mute data-[state=checked]:bg-flame data-[state=checked]:border-flame"
             />
             <span className="text-xs leading-relaxed text-cream2">
-              text me about events &amp; deals near me. reply STOP anytime.
+              Text me about events &amp; deals near me. Reply STOP anytime.
             </span>
           </label>
 
           <div>
-            <span className={labelClass}>what are you mainly after?</span>
+            <span className={labelClass}>What are you mainly after?</span>
             <Select onValueChange={(v) => bammerForm.setValue("vibe", v, { shouldValidate: true })}>
               <SelectTrigger className={fieldClass}>
-                <SelectValue placeholder="pick a vibe" />
+                <SelectValue placeholder="Pick a vibe" />
               </SelectTrigger>
               <SelectContent className="border-hairline bg-ink2">
-                <SelectItem value="live-music">live music &amp; gigs</SelectItem>
-                <SelectItem value="themed-events">themed / bammer-only events</SelectItem>
-                <SelectItem value="cheap-drinks">the best drink deals</SelectItem>
-                <SelectItem value="big-nights">big nights with mates</SelectItem>
-                <SelectItem value="chilled">chilled bars &amp; spots</SelectItem>
+                <SelectItem value="live-music">Live music &amp; gigs</SelectItem>
+                <SelectItem value="themed-events">Themed / Bammer-only events</SelectItem>
+                <SelectItem value="cheap-drinks">The best drink deals</SelectItem>
+                <SelectItem value="big-nights">Big nights with mates</SelectItem>
+                <SelectItem value="chilled">Chilled bars &amp; spots</SelectItem>
               </SelectContent>
             </Select>
             {e.vibe && <p className="mt-1 text-xs text-error">{e.vibe.message}</p>}
           </div>
 
           <div>
-            <span className={labelClass}>how often are you out?</span>
+            <span className={labelClass}>How often are you out?</span>
             <Select onValueChange={(v) => bammerForm.setValue("frequency", v, { shouldValidate: true })}>
               <SelectTrigger className={fieldClass}>
-                <SelectValue placeholder="pick one" />
+                <SelectValue placeholder="Pick one" />
               </SelectTrigger>
               <SelectContent className="border-hairline bg-ink2">
-                <SelectItem value="multiple-week">a few times a week</SelectItem>
-                <SelectItem value="weekly">most weekends</SelectItem>
-                <SelectItem value="monthly">a couple times a month</SelectItem>
-                <SelectItem value="occasionally">now and then</SelectItem>
+                <SelectItem value="multiple-week">A few times a week</SelectItem>
+                <SelectItem value="weekly">Most weekends</SelectItem>
+                <SelectItem value="monthly">A couple times a month</SelectItem>
+                <SelectItem value="occasionally">Now and then</SelectItem>
               </SelectContent>
             </Select>
             {e.frequency && <p className="mt-1 text-xs text-error">{e.frequency.message}</p>}
           </div>
 
           <div>
-            <span className={labelClass}>what would make BamSip a win for you? (optional)</span>
+            <span className={labelClass}>What would make BamSip a win for you? (optional)</span>
             <Textarea
               {...bammerForm.register("motivation")}
-              placeholder="e.g. never miss a good night, save on rounds..."
+              placeholder="e.g. Never miss a good night, save on rounds..."
               className="min-h-[72px] rounded-xl border-hairline bg-ink3 text-cream placeholder:text-mute focus:border-flame focus:ring-flame"
             />
           </div>
@@ -318,7 +318,7 @@ export function SignupForm({ variant, headline }: SignupFormProps) {
               <Loader2 className="h-5 w-5 animate-spin" />
             ) : (
               <>
-                register interest
+                Register interest
                 <ArrowRight className="ml-2 h-4 w-4" />
               </>
             )}
@@ -341,26 +341,26 @@ export function SignupForm({ variant, headline }: SignupFormProps) {
       className="w-full max-w-md"
     >
       {headline && (
-        <h3 className="mb-6 text-center text-xl font-bold lowercase text-cream">
+        <h3 className="mb-6 text-center text-xl font-bold text-cream">
           {headline}
         </h3>
       )}
       <form onSubmit={venueForm.handleSubmit(onSubmitVenue)} className="space-y-4">
         <div>
-          <Input {...venueForm.register("venueName")} placeholder="venue name" className={fieldClass} />
+          <Input {...venueForm.register("venueName")} placeholder="Venue name" className={fieldClass} />
           {ve.venueName && <p className="mt-1 text-xs text-error">{ve.venueName.message}</p>}
         </div>
 
         <div>
-          <Input {...venueForm.register("contactName")} placeholder="your name" className={fieldClass} />
+          <Input {...venueForm.register("contactName")} placeholder="Your name" className={fieldClass} />
           {ve.contactName && <p className="mt-1 text-xs text-error">{ve.contactName.message}</p>}
         </div>
 
         <div>
-          <span className={labelClass}>your role</span>
+          <span className={labelClass}>Your role</span>
           <Select onValueChange={(v) => venueForm.setValue("role", v, { shouldValidate: true })}>
             <SelectTrigger className={fieldClass}>
-              <SelectValue placeholder="select your role" />
+              <SelectValue placeholder="Select your role" />
             </SelectTrigger>
             <SelectContent className="border-hairline bg-ink2">
               <SelectItem value="owner">Owner</SelectItem>
@@ -373,14 +373,14 @@ export function SignupForm({ variant, headline }: SignupFormProps) {
         </div>
 
         <div>
-          <Input {...venueForm.register("email")} type="email" placeholder="email" className={fieldClass} />
+          <Input {...venueForm.register("email")} type="email" placeholder="Email" className={fieldClass} />
           {ve.email && <p className="mt-1 text-xs text-error">{ve.email.message}</p>}
         </div>
 
         <div>
           <PhoneInput
             accent="amber"
-            placeholder="phone (optional)"
+            placeholder="Phone (optional)"
             onChange={(v) => venueForm.setValue("phone", v)}
           />
         </div>
@@ -392,15 +392,15 @@ export function SignupForm({ variant, headline }: SignupFormProps) {
             className="mt-0.5 border-mute data-[state=checked]:bg-amber data-[state=checked]:border-amber"
           />
           <span className="text-xs leading-relaxed text-cream2">
-            ok to text me about onboarding. reply STOP anytime.
+            OK to text me about onboarding. Reply STOP anytime.
           </span>
         </label>
 
         <div>
-          <span className={labelClass}>what kind of venue?</span>
+          <span className={labelClass}>What kind of venue?</span>
           <Select onValueChange={(v) => venueForm.setValue("venueType", v, { shouldValidate: true })}>
             <SelectTrigger className={fieldClass}>
-              <SelectValue placeholder="pick one" />
+              <SelectValue placeholder="Pick one" />
             </SelectTrigger>
             <SelectContent className="border-hairline bg-ink2">
               <SelectItem value="bar">Bar</SelectItem>
@@ -415,27 +415,27 @@ export function SignupForm({ variant, headline }: SignupFormProps) {
         </div>
 
         <div>
-          <span className={labelClass}>what do you most want from BamSip?</span>
+          <span className={labelClass}>What do you most want from BamSip?</span>
           <Select onValueChange={(v) => venueForm.setValue("goal", v, { shouldValidate: true })}>
             <SelectTrigger className={fieldClass}>
-              <SelectValue placeholder="main goal" />
+              <SelectValue placeholder="Main goal" />
             </SelectTrigger>
             <SelectContent className="border-hairline bg-ink2">
-              <SelectItem value="fill-quiet">fill quiet nights</SelectItem>
-              <SelectItem value="new-customers">reach new customers</SelectItem>
-              <SelectItem value="host-events">host themed / bammer events</SelectItem>
-              <SelectItem value="spend">increase spend per head</SelectItem>
-              <SelectItem value="data">understand my customers</SelectItem>
+              <SelectItem value="fill-quiet">Fill quiet nights</SelectItem>
+              <SelectItem value="new-customers">Reach new customers</SelectItem>
+              <SelectItem value="host-events">Host themed / Bammer events</SelectItem>
+              <SelectItem value="spend">Increase spend per head</SelectItem>
+              <SelectItem value="data">Understand my customers</SelectItem>
             </SelectContent>
           </Select>
           {ve.goal && <p className="mt-1 text-xs text-error">{ve.goal.message}</p>}
         </div>
 
         <div>
-          <span className={labelClass}>biggest challenge right now? (optional)</span>
+          <span className={labelClass}>Biggest challenge right now? (optional)</span>
           <Textarea
             {...venueForm.register("challenge")}
-            placeholder="e.g. midweek footfall, standing out..."
+            placeholder="e.g. Midweek footfall, standing out..."
             className={textareaClass}
           />
         </div>
@@ -449,7 +449,7 @@ export function SignupForm({ variant, headline }: SignupFormProps) {
             <Loader2 className="h-5 w-5 animate-spin" />
           ) : (
             <>
-              register interest
+              Register interest
               <ArrowRight className="ml-2 h-4 w-4" />
             </>
           )}

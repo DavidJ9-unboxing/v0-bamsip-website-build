@@ -24,18 +24,18 @@ import { images } from "@/lib/images"
 const howItWorksSteps = [
   {
     number: 1,
-    headline: "see what's on, and what's hot",
-    body: "a live map of deals near you right now, plus events and bammer-only nights worth planning for.",
+    headline: "See what's on, and what's hot",
+    body: "A live map of deals near you right now, plus events and Bammer-only nights worth planning for.",
   },
   {
     number: 2,
-    headline: "lock it in with mates",
-    body: "grab your spot, pre-buy your drinks at a discount, share the plan to the group.",
+    headline: "Lock it in with mates",
+    body: "Grab your spot, pre-buy your drinks at a discount, share the plan to the group.",
   },
   {
     number: 3,
-    headline: "turn up and tap",
-    body: "hold your phone to the reader at the bar. sorted. now enjoy the night.",
+    headline: "Turn up and tap",
+    body: "Hold your phone to the reader at the bar. Sorted. Now enjoy the night.",
   },
 ]
 
@@ -89,20 +89,20 @@ export function BammersContent() {
             >
               <span className="inline-flex items-center gap-2 rounded-full border border-hairline bg-ink2/60 px-3 py-1 text-xs text-cream2 backdrop-blur">
                 <span className="h-1.5 w-1.5 rounded-full bg-success" />
-                for bammers
+                For Bammers
               </span>
               <h1 className="mt-5 font-display text-5xl font-bold leading-[0.95] tracking-tight text-balance text-cream sm:text-6xl lg:text-7xl">
-                <span className="lowercase">smarter </span>
-                <span className="lowercase text-flame">nights out.</span>
+                <span>Smarter </span>
+                <span className="text-flame">nights out.</span>
               </h1>
               <p className="mx-auto mt-5 max-w-md text-lg leading-relaxed text-cream2 lg:mx-0">
-                a big themed night or just a great one with your mates. either
+                A big themed night or just a great one with your mates. Either
                 way, you see exactly where the best deals are right now, and your
                 drinks are pre-bought for less before you head out.
               </p>
 
               <div className="mt-6 flex flex-wrap items-center justify-center gap-2 lg:justify-start">
-                {["free to download", "live deals near you", "save up to 40%"].map((chip) => (
+                {["Free to download", "Live deals near you", "Save up to 40%"].map((chip) => (
                   <span
                     key={chip}
                     className="rounded-full border border-hairline bg-ink2/60 px-3 py-1 text-xs text-cream2 backdrop-blur"
@@ -133,9 +133,9 @@ export function BammersContent() {
       <section className="px-4 pb-6 sm:px-6 lg:px-8">
         <div className="mx-auto grid max-w-5xl gap-4 sm:grid-cols-3">
           {[
-            { img: images.crowd, label: "nights with your people" },
-            { img: images.cocktails, label: "see the deals, right now" },
-            { img: images.live, label: "events & bammer-only nights" },
+            { img: images.crowd, label: "Nights with your people" },
+            { img: images.cocktails, label: "See the deals, right now" },
+            { img: images.live, label: "Events & Bammer-only nights" },
           ].map((item, i) => (
             <motion.figure
               key={item.label}
@@ -153,7 +153,7 @@ export function BammersContent() {
                 className="object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-transparent" />
-              <figcaption className="absolute bottom-4 left-4 font-display text-lg font-semibold lowercase text-cream">
+              <figcaption className="absolute bottom-4 left-4 font-display text-lg font-semibold text-cream">
                 {item.label}
               </figcaption>
             </motion.figure>
@@ -201,11 +201,11 @@ export function BammersContent() {
           style={{ background: "radial-gradient(circle, rgba(255,107,84,0.18), transparent 70%)" }}
         />
         <div className="relative mx-auto flex max-w-md flex-col items-center text-center">
-          <h2 className="mb-3 font-display text-3xl font-bold lowercase text-balance text-cream sm:text-4xl">
-            be first through the door.
+          <h2 className="mb-3 font-display text-3xl font-bold text-balance text-cream sm:text-4xl">
+            Be first through the door.
           </h2>
           <p className="mb-8 text-cream2">
-            register your interest and we&apos;ll get you in for the Manchester
+            Register your interest and we&apos;ll get you in for the Manchester
             launch this July, plus your own invite link to earn £5 for every 50
             mates you bring.
           </p>

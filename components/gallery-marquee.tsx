@@ -5,14 +5,14 @@ import { motion } from "framer-motion"
 import { images, galleryImages } from "@/lib/images"
 
 const captions: Record<string, string> = {
-  crowd: "nights with your people",
-  cocktails: "drinks, locked in",
-  barInterior: "the city's best rooms",
-  live: "live music & themed nights",
-  bartender: "deals dropping near you",
+  crowd: "Nights with your people",
+  cocktails: "Drinks, locked in",
+  barInterior: "The city's best rooms",
+  live: "Live music & themed nights",
+  bartender: "Deals dropping near you",
   street: "Manchester after dark",
-  toast: "plan with mates",
-  heroNight: "your next big night",
+  toast: "Plan with mates",
+  heroNight: "Your next big night",
 }
 
 export function GalleryMarquee() {
@@ -29,10 +29,10 @@ export function GalleryMarquee() {
         className="mx-auto mb-10 max-w-2xl px-4 text-center"
       >
         <p className="text-xs font-medium uppercase tracking-wider text-flame">
-          this is the night
+          This is the night
         </p>
         <h2 className="mt-3 font-display text-3xl font-bold text-balance text-cream sm:text-4xl">
-          the good stuff, every night of the week.
+          The good stuff, every night of the week.
         </h2>
       </motion.div>
 
@@ -57,7 +57,7 @@ export function GalleryMarquee() {
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-transparent to-transparent" />
-                <figcaption className="absolute bottom-4 left-4 font-display text-lg font-semibold lowercase text-cream">
+                <figcaption className="absolute bottom-4 left-4 font-display text-lg font-semibold text-cream">
                   {captions[key]}
                 </figcaption>
               </figure>

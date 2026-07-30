@@ -38,55 +38,55 @@ const sampleEvents = [
   {
     icon: Music,
     name: "Northern Quarter Live Sessions",
-    cadence: "every other Friday",
+    cadence: "Every other Friday",
     blurb:
-      "a rotating line-up of Manchester's best up-and-coming acts, with a pre-bought drinks bundle on arrival.",
-    venueWin: "pre-sold 120-cap room",
-    bammerWin: "early-access tickets + member pricing",
+      "A rotating line-up of Manchester's best up-and-coming acts, with a pre-bought drinks bundle on arrival.",
+    venueWin: "Pre-sold 120-cap room",
+    bammerWin: "Early-access tickets + member pricing",
   },
   {
     icon: Wine,
     name: "Cocktail Masterclass & Late",
-    cadence: "monthly, midweek",
+    cadence: "Monthly, midweek",
     blurb:
-      "a hands-on masterclass with the bar team, then the room turns into the night. drinks deals run till close.",
-    venueWin: "fills a quiet Tuesday",
-    bammerWin: "two cocktails made + kept",
+      "A hands-on masterclass with the bar team, then the room turns into the night. Drinks deals run till close.",
+    venueWin: "Fills a quiet Tuesday",
+    bammerWin: "Two cocktails made + kept",
   },
   {
     icon: GraduationCap,
     name: "Student Takeover Thursdays",
-    cadence: "term-time weekly",
+    cadence: "Term-time weekly",
     blurb:
-      "a bammer-only student night with capped deals, a DJ, and group plans built straight into the app.",
-    venueWin: "guaranteed term-time footfall",
-    bammerWin: "save up to 40% with mates",
+      "A Bammer-only student night with capped deals, a DJ, and group plans built straight into the app.",
+    venueWin: "Guaranteed term-time footfall",
+    bammerWin: "Save up to 40% with mates",
   },
 ]
 
 const venueWins = [
   {
     icon: CalendarCheck2,
-    title: "guaranteed bookings",
-    body: "tickets and drinks bundles are pre-sold before the doors open. the night is funded before it starts.",
+    title: "Guaranteed bookings",
+    body: "Tickets and drinks bundles are pre-sold before the doors open. The night is funded before it starts.",
   },
   {
     icon: TrendingUp,
-    title: "revenue you can forecast",
-    body: "a planned calendar of bammer nights turns your quietest windows into reliable, repeatable income.",
+    title: "Revenue you can forecast",
+    body: "A planned calendar of Bammer nights turns your quietest windows into reliable, repeatable income.",
   },
 ]
 
 const bammerWins = [
   {
     icon: Ticket,
-    title: "a night worth planning for",
-    body: "curated line-ups, themed rooms and member-only deals. not just whatever's open on the night.",
+    title: "A night worth planning for",
+    body: "Curated line-ups, themed rooms and member-only deals. Not just whatever's open on the night.",
   },
   {
     icon: ShieldCheck,
-    title: "an almost-guaranteed good one",
-    body: "the venue's sorted, your drinks are pre-bought, your mates are in. you just turn up and enjoy it.",
+    title: "An almost-guaranteed good one",
+    body: "The venue's sorted, your drinks are pre-bought, your mates are in. You just turn up and enjoy it.",
   },
 ]
 
@@ -104,15 +104,15 @@ export function PlannedEvents({ accent = "flame" }: { accent?: Accent }) {
           className="mx-auto mb-12 max-w-2xl text-center"
         >
           <p className={`text-xs font-medium uppercase tracking-wider ${a.text}`}>
-            planned bammer events
+            Planned Bammer events
           </p>
           <h2 className="mt-3 font-display text-3xl font-bold text-balance text-cream sm:text-4xl">
-            the nights everyone wins.
+            The nights everyone wins.
           </h2>
           <p className="mt-4 text-cream2">
-            curated, recurring nights built with our venues. pre-sold so the bar
-            fills, and locked-in so the night lands. revenue for the venue, a
-            near-guaranteed great time for the bammers.
+            Curated, recurring nights built with our venues. Pre-sold so the bar
+            fills, and locked-in so the night lands. Revenue for the venue, a
+            near-guaranteed great time for the Bammers.
           </p>
         </motion.div>
 
@@ -128,11 +128,11 @@ export function PlannedEvents({ accent = "flame" }: { accent?: Accent }) {
             <div className="flex items-center gap-2">
               <span className="h-1.5 w-1.5 rounded-full bg-amber" />
               <p className="text-xs font-medium uppercase tracking-wider text-amber">
-                for venues
+                For venues
               </p>
             </div>
             <h3 className="mt-3 font-display text-xl font-semibold text-cream">
-              revenue you can plan around.
+              Revenue you can plan around.
             </h3>
             <ul className="mt-5 space-y-5">
               {venueWins.map((w) => (
@@ -163,11 +163,11 @@ export function PlannedEvents({ accent = "flame" }: { accent?: Accent }) {
             <div className="flex items-center gap-2">
               <span className="h-1.5 w-1.5 rounded-full bg-flame" />
               <p className="text-xs font-medium uppercase tracking-wider text-flame">
-                for bammers
+                For Bammers
               </p>
             </div>
             <h3 className="mt-3 font-display text-xl font-semibold text-cream">
-              a great night, near-guaranteed.
+              A great night, near-guaranteed.
             </h3>
             <ul className="mt-5 space-y-5">
               {bammerWins.map((w) => (
@@ -194,7 +194,7 @@ export function PlannedEvents({ accent = "flame" }: { accent?: Accent }) {
           <div className="mb-6 flex items-center gap-3">
             <Users className={`h-4 w-4 ${a.text}`} />
             <p className="text-sm font-medium text-cream2">
-              a taste of what&apos;s on the calendar
+              A taste of what&apos;s on the calendar
             </p>
           </div>
 
@@ -227,12 +227,12 @@ export function PlannedEvents({ accent = "flame" }: { accent?: Accent }) {
                 <div className="mt-4 grid gap-2 border-t border-hairline pt-4">
                   <div className="flex items-center gap-2 text-xs text-cream2">
                     <span className="h-1.5 w-1.5 rounded-full bg-amber" />
-                    <span className="font-medium text-cream">venue:</span>
+                    <span className="font-medium text-cream">Venue:</span>
                     {ev.venueWin}
                   </div>
                   <div className="flex items-center gap-2 text-xs text-cream2">
                     <span className="h-1.5 w-1.5 rounded-full bg-flame" />
-                    <span className="font-medium text-cream">bammer:</span>
+                    <span className="font-medium text-cream">Bammer:</span>
                     {ev.bammerWin}
                   </div>
                 </div>

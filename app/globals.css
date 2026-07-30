@@ -44,8 +44,8 @@
 }
 
 @theme inline {
-  --font-sans: var(--font-inter), 'Inter Fallback', system-ui, sans-serif;
-  --font-display: var(--font-space-grotesk), var(--font-inter), system-ui, sans-serif;
+  --font-sans: var(--font-sora), 'Sora Fallback', system-ui, sans-serif;
+  --font-display: var(--font-sora), system-ui, sans-serif;
   --font-mono: 'JetBrains Mono', monospace;
   --color-background: var(--background);
   --color-foreground: var(--foreground);

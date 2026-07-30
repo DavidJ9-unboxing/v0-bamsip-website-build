@@ -40,7 +40,7 @@ export default async function ConfirmPage({
             </h1>
             <p className="text-sm leading-relaxed text-cream2">
               {kind === "bammer"
-                ? "You're on the BamSip list. Check your inbox for your referral link — earn £5 for every 50 mates who join."
+                ? "You're on the BamSip list. Check your inbox for your referral link - earn £5 for every 50 mates who join."
                 : "Thanks for confirming. Our team will be in touch about getting your venue on board."}
             </p>
           </>

@@ -1,5 +1,5 @@
 // Deterministic mock data for the interactive app demo.
-// No random values — keeps the demo stable across renders.
+// No random values - keeps the demo stable across renders.
 
 export type Vibe = "Chill" | "Party" | "Live" | "Food" | "Deals"
 
@@ -217,7 +217,7 @@ export const DEMO_EVENTS: DemoEvent[] = [
     price: 12,
     was: 18,
     perk: "2 spritz + small plate",
-    blurb: "Lazy Sunday on the roof — aperol, limoncello and a kitchen plate to share.",
+    blurb: "Lazy Sunday on the roof - aperol, limoncello and a kitchen plate to share.",
     lineup: ["Acoustic afternoon", "Sunset DJ set"],
   },
 ]

@@ -120,7 +120,7 @@ export function VenueEmailComposer({
     })
   }, [venuesView, search, sourceFilter, statusFilter])
 
-  // Only emailable rows can be (de)selected — non-emailable are excluded from bulk.
+  // Only emailable rows can be (de)selected - non-emailable are excluded from bulk.
   const selectableFiltered = useMemo(
     () => filtered.filter((v) => v.emailable),
     [filtered],
@@ -317,7 +317,7 @@ export function VenueEmailComposer({
       const parts = [`${res.sent} sent`]
       if (res.failed) parts.push(`${res.failed} failed`)
       if (res.skipped) parts.push(`${res.skipped} skipped`)
-      setResult(`Campaign complete — ${parts.join(" · ")} of ${res.total}.`)
+      setResult(`Campaign complete - ${parts.join(" · ")} of ${res.total}.`)
       setSelected(new Set())
       router.refresh()
     })
@@ -514,7 +514,7 @@ export function VenueEmailComposer({
               placeholder="{{venueName}} x BamSip"
             />
             <div className="flex flex-col gap-1.5">
-              <span className="text-xs text-mute">A/B test variants — click to use:</span>
+              <span className="text-xs text-mute">A/B test variants - click to use:</span>
               <div className="flex flex-wrap gap-1.5">
                 {VENUE_LAUNCH_SUBJECTS.map((s, i) => {
                   const active = subject === s
@@ -666,7 +666,7 @@ export function VenueEmailComposer({
                   {previewOptions.map((v) => (
                     <SelectItem key={v.key} value={v.key}>
                       {v.venueName}
-                      {v.contactName ? ` — ${v.contactName}` : ""}
+                      {v.contactName ? ` - ${v.contactName}` : ""}
                     </SelectItem>
                   ))}
                 </SelectContent>

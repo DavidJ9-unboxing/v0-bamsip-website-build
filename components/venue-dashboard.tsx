@@ -3,7 +3,7 @@
 import { motion } from "framer-motion"
 import { TrendingUp, Banknote, Ticket, Users, Zap } from "lucide-react"
 
-// Deterministic mock data — never randomised, so it stays stable on refresh.
+// Deterministic mock data - never randomised, so it stays stable on refresh.
 const footfall = [
   { hour: "6", value: 12 },
   { hour: "7", value: 20 },

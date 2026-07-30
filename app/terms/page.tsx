@@ -3,7 +3,7 @@ import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 
 export const metadata: Metadata = {
-  title: "Terms of Service — BamSip",
+  title: "Terms of Service - BamSip",
   description: "BamSip terms of service and conditions of use.",
 }
 

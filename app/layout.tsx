@@ -1,30 +1,25 @@
 import type { Metadata, Viewport } from "next"
-import { Inter, Space_Grotesk } from "next/font/google"
+import { Sora } from "next/font/google"
 import { Analytics } from "@vercel/analytics/next"
 import { Suspense } from "react"
 import { PageViewTracker } from "@/components/analytics/page-view-tracker"
 import { ServiceWorkerCleanup } from "@/components/service-worker-cleanup"
 import "./globals.css"
 
-const inter = Inter({
+const sora = Sora({
   subsets: ["latin"],
-  variable: "--font-inter",
-})
-
-const spaceGrotesk = Space_Grotesk({
-  subsets: ["latin"],
-  variable: "--font-space-grotesk",
+  variable: "--font-sora",
 })
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://bamsip.com"
 
 export const metadata: Metadata = {
-  title: "BamSip — Smarter nights out.",
+  title: "BamSip - Smarter nights out.",
   description:
     "Manchester's nightlife app for pre-bought drinks, live deals, venue discovery, and smarter nights out.",
   metadataBase: new URL(SITE_URL),
   openGraph: {
-    title: "BamSip — Smarter nights out.",
+    title: "BamSip - Smarter nights out.",
     description:
       "Manchester's nightlife app for pre-bought drinks, live deals, venue discovery, and smarter nights out.",
     url: SITE_URL,
@@ -34,7 +29,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "BamSip — Smarter nights out.",
+    title: "BamSip - Smarter nights out.",
     description:
       "Manchester's nightlife app for pre-bought drinks, live deals, venue discovery, and smarter nights out.",
   },
@@ -58,7 +53,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${spaceGrotesk.variable} bg-ink`}
+      className={`${sora.variable} bg-ink`}
     >
       <body className="font-sans antialiased min-h-screen bg-ink text-cream">
         {children}

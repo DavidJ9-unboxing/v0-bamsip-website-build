@@ -2,7 +2,7 @@ import type React from "react"
 import { AdminNav } from "@/components/admin/admin-nav"
 import { getAdminSession } from "@/lib/admin"
 
-export const metadata = { title: "Admin — BamSip" }
+export const metadata = { title: "Admin - BamSip" }
 
 export default async function AdminLayout({
   children,

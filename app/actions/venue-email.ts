@@ -74,7 +74,7 @@ const ASSET_VERSION =
 /** Turns a /public-relative hero path into an absolute URL for email clients. */
 function absoluteHero(path: string) {
   if (!path) return path
-  // External/override URLs are used verbatim — we don't own their caching.
+  // External/override URLs are used verbatim - we don't own their caching.
   if (/^https?:\/\//i.test(path)) return path
   const url = `${SITE_ORIGIN}${path.startsWith("/") ? "" : "/"}${path}`
   return `${url}${url.includes("?") ? "&" : "?"}v=${ASSET_VERSION}`
@@ -225,7 +225,7 @@ export async function getEmailableVenues(): Promise<EmailableVenue[]> {
       email,
       status: r.status,
       category: r.venueType ?? null,
-      // Signups are our warmest leads — float them above the directory.
+      // Signups are our warmest leads - float them above the directory.
       priority: -1,
       tier: null,
       confidence: null,
@@ -337,7 +337,7 @@ export async function sendVenueCampaign(input: {
   const recipients = await resolveRecipients(input.recipientKeys)
   if (!recipients.length) return { ok: false as const, error: "No valid recipients selected." }
 
-  // Directory rows that were successfully emailed — bump their send tracking.
+  // Directory rows that were successfully emailed - bump their send tracking.
   const sentDirectoryIds: number[] = []
   // Of those, the ones still 'prospect' get advanced to 'pending'.
   const prospectIds = new Set<number>()

@@ -37,7 +37,7 @@ export function ChainMark({ className = "" }: { className?: string }) {
         stroke="var(--cream)"
         strokeWidth="3.6"
       />
-      {/* right link (flame) — sits over the left at the bottom crossing */}
+      {/* right link (flame) - sits over the left at the bottom crossing */}
       <circle
         cx="30"
         cy="24"

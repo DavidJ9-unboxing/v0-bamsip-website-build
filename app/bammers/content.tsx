@@ -77,7 +77,7 @@ export function BammersContent() {
     <div className="min-h-screen bg-ink">
       <Header />
 
-      {/* STEP 1 — Need / desire */}
+      {/* STEP 1 - Need / desire */}
       <section className="relative overflow-hidden pt-28 pb-16 sm:pt-32 lg:pt-40 lg:pb-24">
         <HeroBackground />
         <div className="relative z-10 mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-8 lg:px-8">
@@ -129,7 +129,7 @@ export function BammersContent() {
         </div>
       </section>
 
-      {/* Visual break — the vibe */}
+      {/* Visual break - the vibe */}
       <section className="px-4 pb-6 sm:px-6 lg:px-8">
         <div className="mx-auto grid max-w-5xl gap-4 sm:grid-cols-3">
           {[
@@ -161,37 +161,37 @@ export function BammersContent() {
         </div>
       </section>
 
-      {/* STEP 2 — What's wrong with current solutions */}
+      {/* STEP 2 - What's wrong with current solutions */}
       <PainPoints />
 
-      {/* STEP 3 — Benefits (functional / emotional / financial) */}
+      {/* STEP 3 - Benefits (functional / emotional / financial) */}
       <BenefitsTriad />
 
-      {/* STEP 4 — Reasons to believe: see it, learn the mechanism, trust the backers */}
+      {/* STEP 4 - Reasons to believe: see it, learn the mechanism, trust the backers */}
       <DemoSection />
       <HowItWorks steps={howItWorksSteps} />
 
-      {/* Flagship product — planned bammer events (win-win) */}
+      {/* Flagship product - planned bammer events (win-win) */}
       <PlannedEvents accent="flame" />
 
-      {/* When it's happening — Manchester July → summer → Christmas */}
+      {/* When it's happening - Manchester July → summer → Christmas */}
       <EventTimeline />
 
       <SocialProof variant="compact" />
 
-      {/* STEP 5 — Testimonials */}
+      {/* STEP 5 - Testimonials */}
       <Testimonials />
 
-      {/* Referral reward — £5 per 50 mates */}
+      {/* Referral reward - £5 per 50 mates */}
       <ReferralOffer />
 
-      {/* STEP 6 — Build the value */}
+      {/* STEP 6 - Build the value */}
       <ValueStack />
 
       {/* Objection handling */}
       <FAQ items={faqItems} />
 
-      {/* STEP 7 — CTA */}
+      {/* STEP 7 - CTA */}
       <section
         id="waitlist"
         className="relative overflow-hidden border-t border-hairline px-4 py-20 sm:px-6 lg:px-8"
@@ -215,7 +215,7 @@ export function BammersContent() {
 
       <Footer />
 
-      {/* Floating CTA — the only persistent CTA on this page */}
+      {/* Floating CTA - the only persistent CTA on this page */}
       <motion.div
         initial={{ opacity: 0, y: 40 }}
         animate={{ opacity: 1, y: 0 }}

@@ -33,7 +33,7 @@ const accentMap = {
   },
 } as const
 
-// Concrete sample nights — placeholder copy venues/bammers can relate to.
+// Concrete sample nights - placeholder copy venues/bammers can relate to.
 const sampleEvents = [
   {
     icon: Music,

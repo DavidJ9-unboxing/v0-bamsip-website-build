@@ -34,7 +34,7 @@ export function DemoSection() {
             have a play. it&apos;s the real thing.
           </h2>
           <p className="mt-3 text-cream2">
-            tap through the journey — home, map, a venue, pre-buy, then redeem at
+            tap through the journey - home, map, a venue, pre-buy, then redeem at
             the bar.
           </p>
         </div>

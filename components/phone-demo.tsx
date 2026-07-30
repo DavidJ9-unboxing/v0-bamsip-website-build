@@ -292,7 +292,7 @@ export function PhoneDemo({ float = false }: { float?: boolean }) {
                     Planned events
                   </h2>
                   <p className="mt-1 text-[11px] text-mute">
-                    curated nights — reserve your spot before they fill.
+                    curated nights - reserve your spot before they fill.
                   </p>
                   <div className="mt-3 space-y-3">
                     {DEMO_EVENTS.map((e) => (

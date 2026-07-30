@@ -314,7 +314,7 @@ function PostEditor({
                 </Field>
               </div>
 
-              <Field label="Slug (optional — auto from title)">
+              <Field label="Slug (optional - auto from title)">
                 <Input
                   name="slug"
                   defaultValue={post.slug}
@@ -339,7 +339,7 @@ function PostEditor({
                 />
               </Field>
 
-              <Field label="Content (HTML — use <p>, <h2>, <ul>...)">
+              <Field label="Content (HTML - use <p>, <h2>, <ul>...)">
                 <Textarea
                   name="content"
                   defaultValue={post.content}
@@ -383,7 +383,7 @@ function PostEditor({
               {error && <p className="text-sm text-error">{error}</p>}
             </form>
 
-            {/* Share to socials — only for saved posts */}
+            {/* Share to socials - only for saved posts */}
             {post.id > 0 && (
               <div className="mt-4 rounded-xl border border-hairline bg-ink p-3">
                 <p className="flex items-center gap-1.5 text-sm font-medium text-cream">
@@ -408,7 +408,7 @@ function PostEditor({
                             postId: post.id,
                             platform,
                             caption: `${post.title}${
-                              post.excerpt ? ` — ${post.excerpt}` : ""
+                              post.excerpt ? ` - ${post.excerpt}` : ""
                             }`,
                             mediaUrl: post.coverImage ?? undefined,
                             linkUrl: `/blog/${post.slug}`,

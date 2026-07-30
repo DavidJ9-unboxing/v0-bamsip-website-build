@@ -3,7 +3,7 @@
 import { motion } from "framer-motion"
 import { Star, Quote } from "lucide-react"
 
-// PLACEHOLDER testimonials — illustrative of the experience we're building,
+// PLACEHOLDER testimonials - illustrative of the experience we're building,
 // not real user quotes. Replace with verified quotes before public launch.
 const testimonials = [
   {
@@ -83,7 +83,7 @@ export function Testimonials() {
         </div>
 
         <p className="mt-8 text-center text-xs text-mute">
-          {/* Honesty note — pre-launch */}
+          {/* Honesty note - pre-launch */}
           Illustrative of the BamSip experience. Verified user reviews land at
           Manchester launch.
         </p>

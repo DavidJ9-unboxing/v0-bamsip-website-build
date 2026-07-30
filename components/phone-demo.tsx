@@ -201,7 +201,7 @@ export function PhoneDemo({ float = false }: { float?: boolean }) {
                       onClick={() => setScreen("events")}
                       className="text-[11px] font-medium text-flame"
                     >
-                      see all
+                      See all
                     </button>
                   </div>
                   <div className="flex gap-3 overflow-x-auto pb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
@@ -232,7 +232,7 @@ export function PhoneDemo({ float = false }: { float?: boolean }) {
                     onClick={() => setScreen("home")}
                     className="mt-2 flex items-center gap-1 text-xs text-mute"
                   >
-                    <ChevronLeft className="h-4 w-4" /> back
+                    <ChevronLeft className="h-4 w-4" /> Back
                   </button>
                   <div className="mt-2 flex items-center justify-between">
                     <h2 className="font-display text-lg font-bold text-cream">
@@ -243,7 +243,7 @@ export function PhoneDemo({ float = false }: { float?: boolean }) {
                     </span>
                   </div>
                   <p className="mt-1 text-[11px] text-mute">
-                    pre-buy any deal and redeem at the bar.
+                    Pre-buy any deal and redeem at the bar.
                   </p>
                   <div className="mt-3 space-y-2">
                     {DEMO_VENUES.map((v) => (
@@ -286,13 +286,13 @@ export function PhoneDemo({ float = false }: { float?: boolean }) {
                     onClick={() => setScreen("home")}
                     className="mt-2 flex items-center gap-1 text-xs text-mute"
                   >
-                    <ChevronLeft className="h-4 w-4" /> back
+                    <ChevronLeft className="h-4 w-4" /> Back
                   </button>
                   <h2 className="mt-2 font-display text-lg font-bold text-cream">
                     Planned events
                   </h2>
                   <p className="mt-1 text-[11px] text-mute">
-                    curated nights - reserve your spot before they fill.
+                    Curated nights - reserve your spot before they fill.
                   </p>
                   <div className="mt-3 space-y-3">
                     {DEMO_EVENTS.map((e) => (
@@ -389,7 +389,7 @@ export function PhoneDemo({ float = false }: { float?: boolean }) {
                           {event.perk}
                         </p>
                         <p className="text-[11px] text-flame">
-                          only {event.spotsLeft} of {event.spotsTotal} spots left
+                          Only {event.spotsLeft} of {event.spotsTotal} spots left
                         </p>
                       </div>
                       <div className="text-right">
@@ -406,7 +406,7 @@ export function PhoneDemo({ float = false }: { float?: boolean }) {
                       onClick={joinEvent}
                       className="mt-4 w-full rounded-xl bg-violet py-3 text-sm font-semibold text-cream"
                     >
-                      reserve my spot
+                      Reserve my spot
                     </button>
                   </div>
                 </motion.div>
@@ -506,7 +506,7 @@ export function PhoneDemo({ float = false }: { float?: boolean }) {
                       onClick={() => setScreen("prebuy")}
                       className="mt-4 w-full rounded-xl bg-flame py-3 text-sm font-semibold text-cream"
                     >
-                      pre-buy this deal
+                      Pre-buy this deal
                     </button>
                   </div>
                 </motion.div>
@@ -523,7 +523,7 @@ export function PhoneDemo({ float = false }: { float?: boolean }) {
                     onClick={() => setScreen("venue")}
                     className="mt-2 flex items-center gap-1 text-xs text-mute"
                   >
-                    <ChevronLeft className="h-4 w-4" /> back
+                    <ChevronLeft className="h-4 w-4" /> Back
                   </button>
                   <h2 className="mt-2 font-display text-lg font-bold text-cream">
                     Pre-buy
@@ -535,7 +535,7 @@ export function PhoneDemo({ float = false }: { float?: boolean }) {
                     <p className="text-xs text-cream2">{venue.offer.detail}</p>
 
                     <div className="mt-4 flex items-center justify-between">
-                      <span className="text-xs text-mute">quantity</span>
+                      <span className="text-xs text-mute">Quantity</span>
                       <div className="flex items-center gap-3">
                         <button
                           onClick={() => setQty((q) => Math.max(1, q - 1))}
@@ -558,13 +558,13 @@ export function PhoneDemo({ float = false }: { float?: boolean }) {
                     </div>
 
                     <div className="mt-4 flex items-center justify-between border-t border-hairline pt-3">
-                      <span className="text-sm text-cream2">total</span>
+                      <span className="text-sm text-cream2">Total</span>
                       <span className="font-display text-lg font-bold text-cream">
                         £{(venue.offer.each * qty).toFixed(2)}
                       </span>
                     </div>
                     <p className="text-right text-[11px] text-success">
-                      you save £{((venue.offer.was - venue.offer.each) * qty).toFixed(2)}
+                      You save £{((venue.offer.was - venue.offer.each) * qty).toFixed(2)}
                     </p>
                   </div>
 
@@ -572,7 +572,7 @@ export function PhoneDemo({ float = false }: { float?: boolean }) {
                     onClick={lockIn}
                     className="mt-auto mb-4 w-full rounded-xl bg-flame py-3 text-sm font-semibold text-cream"
                   >
-                    lock it in
+                    Lock it in
                   </button>
                 </motion.div>
               )}
@@ -620,7 +620,7 @@ export function PhoneDemo({ float = false }: { float?: boolean }) {
                             <p className="text-xs text-cream2">{venue.name}</p>
                           </div>
                           <div className="flex items-center justify-between px-4 py-2.5">
-                            <span className="text-xs text-mute">tap to redeem at the bar</span>
+                            <span className="text-xs text-mute">Tap to redeem at the bar</span>
                             <ChevronRight className="h-4 w-4 text-flame" />
                           </div>
                         </button>
@@ -641,7 +641,7 @@ export function PhoneDemo({ float = false }: { float?: boolean }) {
                           </div>
                           <div className="flex items-center justify-between px-4 py-2.5">
                             <span className="text-xs text-success">
-                              you&apos;re on the list · {joinedEvent.perk}
+                              You&apos;re on the list · {joinedEvent.perk}
                             </span>
                             <Check className="h-4 w-4 text-success" />
                           </div>
@@ -652,20 +652,20 @@ export function PhoneDemo({ float = false }: { float?: boolean }) {
                     <div className="mt-10 text-center">
                       <WalletIcon className="mx-auto h-8 w-8 text-mute" />
                       <p className="mt-2 text-sm text-mute">
-                        nothing saved yet
+                        Nothing saved yet
                       </p>
                       <div className="mt-3 flex justify-center gap-2">
                         <button
                           onClick={() => setScreen("offers")}
                           className="rounded-full bg-flame px-4 py-1.5 text-xs font-semibold text-cream"
                         >
-                          find a deal
+                          Find a deal
                         </button>
                         <button
                           onClick={() => setScreen("events")}
                           className="rounded-full bg-violet px-4 py-1.5 text-xs font-semibold text-cream"
                         >
-                          see events
+                          See events
                         </button>
                       </div>
                     </div>
@@ -739,7 +739,7 @@ export function PhoneDemo({ float = false }: { float?: boolean }) {
                         }}
                         className="mt-6 rounded-full bg-ink2 px-5 py-2 text-xs font-medium text-cream2"
                       >
-                        start over
+                        Start over
                       </button>
                     </motion.div>
                   )}
@@ -766,8 +766,8 @@ export function PhoneDemo({ float = false }: { float?: boolean }) {
                     </div>
                   </div>
                   <div className="mt-3 grid grid-cols-2 gap-3">
-                    <Stat label="saved" value="£128" />
-                    <Stat label="nights out" value="23" />
+                    <Stat label="Saved" value="£128" />
+                    <Stat label="Nights out" value="23" />
                   </div>
                 </motion.div>
               )}

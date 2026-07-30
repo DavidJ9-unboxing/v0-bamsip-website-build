@@ -7,10 +7,10 @@ import { Menu, X, ArrowRight } from "lucide-react"
 import { BamSipLogo } from "./bamsip-logo"
 
 const navLinks = [
-  { label: "for bammers", href: "/bammers" },
-  { label: "for venues", href: "/venues" },
-  { label: "blog", href: "/blog" },
-  { label: "faq", href: "/#faq" },
+  { label: "For Bammers", href: "/bammers" },
+  { label: "For Venues", href: "/venues" },
+  { label: "Blog", href: "/blog" },
+  { label: "FAQ", href: "/#faq" },
 ]
 
 export function Header() {
@@ -39,7 +39,7 @@ export function Header() {
           href="/#waitlist"
           className="hidden items-center gap-1.5 rounded-full bg-flame px-4 py-2 text-sm font-semibold text-cream outline-none transition-all hover:bg-flame-soft focus-visible:ring-2 focus-visible:ring-flame focus-visible:ring-offset-2 focus-visible:ring-offset-ink md:inline-flex"
         >
-          join waitlist
+          Join waitlist
           <ArrowRight className="h-4 w-4" />
         </Link>
 
@@ -80,7 +80,7 @@ export function Header() {
                 onClick={() => setOpen(false)}
                 className="mt-2 inline-flex items-center justify-center gap-1.5 rounded-full bg-flame px-4 py-3 text-base font-semibold text-cream"
               >
-                join waitlist
+                Join waitlist
                 <ArrowRight className="h-4 w-4" />
               </Link>
             </div>

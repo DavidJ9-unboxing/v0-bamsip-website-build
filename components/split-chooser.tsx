@@ -10,22 +10,22 @@ const cards = [
   {
     href: "/bammers",
     label: "For Bammers",
-    tagline: "going out",
+    tagline: "Going out",
     icon: Beer,
     accent: "flame" as const,
     image: images.toast,
-    lines: ["see the best deals right now.", "events & bammer-only nights.", "drinks pre-bought for less."],
-    cta: "explore the app",
+    lines: ["See the best deals right now.", "Events & Bammer-only nights.", "Drinks pre-bought for less."],
+    cta: "Explore the app",
   },
   {
     href: "/venues",
     label: "For Venues",
-    tagline: "running a venue",
+    tagline: "Running a venue",
     icon: Store,
     accent: "amber" as const,
     image: images.barInterior,
-    lines: ["fill your dead nights.", "protect your margin.", "see what actually worked."],
-    cta: "see the operator tool",
+    lines: ["Fill your dead nights.", "Protect your margin.", "See what actually worked."],
+    cta: "See the operator tool",
   },
 ]
 
@@ -34,10 +34,10 @@ export function SplitChooser() {
     <section className="px-4 py-20 sm:px-6 lg:px-8">
       <div className="mx-auto mb-10 max-w-2xl text-center">
         <h2 className="font-display text-3xl font-bold text-balance text-cream sm:text-4xl">
-          one app. two sides. everyone wins.
+          One app. Two sides. Everyone wins.
         </h2>
         <p className="mt-3 text-cream2">
-          pick your side and see what BamSip does for you.
+          Pick your side and see what BamSip does for you.
         </p>
       </div>
       <div className="mx-auto grid max-w-5xl gap-6 md:grid-cols-2">

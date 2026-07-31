@@ -395,8 +395,11 @@ export function resolveTailoring(id: number) {
   const hook = HOOKS[id] ?? "";
   return {
     hook,
-    heroImage: t?.heroImage ?? DEFAULT_HERO,
-    heroAlt: t?.heroAlt ?? DEFAULT_HERO_ALT,
+    // All venue emails now use the generic BamSip hero (it's been performing
+    // better than the bespoke per-venue images), so we ignore any custom
+    // TAILORED heroImage/heroAlt and always fall back to the default.
+    heroImage: DEFAULT_HERO,
+    heroAlt: DEFAULT_HERO_ALT,
     subject: t?.subject, // undefined => use the active A/B subject variant
     isTailored: Boolean(hook) || Boolean(t),
   };

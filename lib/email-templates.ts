@@ -162,17 +162,13 @@ export function defaultVenueLaunchContent(ctaUrl: string): VenueEmailContent {
     headline: "we'll buy 100 drinks on your quietest night",
     body: `Hi {{venueName}},
 
-I'm Natan. I'm 20, grew up in Manchester, studying law in Leeds, and I've spent the last few months building an app called BamSip. It's a nightlife app that fills quiet venues. When your room is quiet, you put a live offer on the app and it goes straight to people nearby who are deciding where to go right now. When you're busy, you switch it off.
+I emailed last week about BamSip and I know how these things go, so here's the short version.
 
-I'd love {{venueName}} to be one of the first four venues in Manchester on it, and I'm putting my money where my mouth is.
+We're buying 100 drinks on one of your quiet nights. Not a voucher, not exposure, not a discount we're asking you to fund. Real money into your till, settled like any other tap payment.
 
-Here's the offer. Pick one of your quiet nights and we'll fill the room. 100 people through the door, and we pay for their first drink. All 100, paid straight to your till like any other tap payment.
+That's about £600 of ours going over your bar on a night that would otherwise be slow. All we ask back is a discount for a couple of hours after the free round, so the room doesn't empty the second it's gone. You set the discount and you pick the night.
 
-All we ask in return is that you discount drinks for a couple of hours that night, so the crowd stays and spends after the free round is gone.
-
-This launch night is our first real test, which is why we're paying for it. It costs you nothing beyond the discount. No subscription, no contract, and you set the discount yourself.
-
-We're picking four venues, and they'll be the first bars in Manchester on the app. Reply "interested" and I'll send some dates over. First come, first pick.
+Four venues in Manchester. Reply "interested" and I'll send dates.
 
 Cheers,
 Natan Turner · BamSip`,
